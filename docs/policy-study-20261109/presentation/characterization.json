@@ -1,0 +1,4434 @@
+{
+  "analysis": "Post-hoc, descriptive; no new GPU runs or significance test.",
+  "unit": "Three trial-level medians per cell; request counts are not independent replicates.",
+  "profiles": {
+    "baseline": {
+      "accepted_trials": 90,
+      "prompt_varying_positions": [
+        [
+          "claude:4372a151-7c4b-0a9e-4a2e-d73665931526",
+          "tail-0",
+          "post_tool_tail"
+        ]
+      ],
+      "trace_rounds": 16,
+      "tools": 12,
+      "tool_duration_seconds": {
+        "n": 12,
+        "median": 7.516999959945679,
+        "min": 2.4179999828338623,
+        "max": 72.70899987220764
+      },
+      "planned_trace_input_tokens": 36217,
+      "planned_trace_output_tokens": 328,
+      "rows": [
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            420.51137950000003,
+            413.8746515,
+            415.76183649999996
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 415.76183649999996,
+            "min": 413.8746515,
+            "max": 420.51137950000003
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            40.789446,
+            40.538102,
+            40.67238
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.67238,
+            "min": 40.538102,
+            "max": 40.789446
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            40.130155,
+            39.836019,
+            40.009761
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.009761,
+            "min": 39.836019,
+            "max": 40.130155
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            406.3430005,
+            461.21791200000007,
+            402.5691825
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 406.3430005,
+            "min": 402.5691825,
+            "max": 461.21791200000007
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            44.4270785,
+            40.5571285,
+            38.938426
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.5571285,
+            "min": 38.938426,
+            "max": 44.4270785
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            44.157634,
+            39.801992,
+            37.141806
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 39.801992,
+            "min": 37.141806,
+            "max": 44.157634
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            484.71428099999997,
+            437.10668050000004,
+            502.1128325
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 484.71428099999997,
+            "min": 437.10668050000004,
+            "max": 502.1128325
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            41.459354000000005,
+            40.50917499999999,
+            41.5362695
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.459354000000005,
+            "min": 40.50917499999999,
+            "max": 41.5362695
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            40.593968000000004,
+            40.066182999999995,
+            40.680476
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.593968000000004,
+            "min": 40.066182999999995,
+            "max": 40.680476
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            427.16547249999996,
+            433.327446,
+            412.9865385
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 427.16547249999996,
+            "min": 412.9865385,
+            "max": 433.327446
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            43.1929785,
+            44.187714500000006,
+            45.6730475
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 44.187714500000006,
+            "min": 43.1929785,
+            "max": 45.6730475
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            40.443854,
+            43.405702999999995,
+            45.194902
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 43.405702999999995,
+            "min": 40.443854,
+            "max": 45.194902
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            496.62141199999996,
+            478.536426,
+            436.2878045
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 478.536426,
+            "min": 436.2878045,
+            "max": 496.62141199999996
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            39.970059,
+            41.5093245,
+            44.3784745
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.5093245,
+            "min": 39.970059,
+            "max": 44.3784745
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            38.865247,
+            40.738469,
+            44.900539
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.738469,
+            "min": 38.865247,
+            "max": 44.900539
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            437.994591,
+            476.515695,
+            432.3139465
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 437.994591,
+            "min": 432.3139465,
+            "max": 476.515695
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            41.589375999999994,
+            40.568970500000006,
+            41.315329
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.315329,
+            "min": 40.568970500000006,
+            "max": 41.589375999999994
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            40.648808,
+            39.109742000000004,
+            40.851965
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.648808,
+            "min": 39.109742000000004,
+            "max": 40.851965
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            443.46545849999995,
+            442.5042255,
+            436.7287235
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 442.5042255,
+            "min": 436.7287235,
+            "max": 443.46545849999995
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            42.091094,
+            39.142799000000004,
+            42.1314195
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.091094,
+            "min": 39.142799000000004,
+            "max": 42.1314195
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            41.324198,
+            39.307829000000005,
+            41.282193
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.282193,
+            "min": 39.307829000000005,
+            "max": 41.324198
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            469.51882950000004,
+            408.6367105,
+            411.321884
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 411.321884,
+            "min": 408.6367105,
+            "max": 469.51882950000004
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            40.9291495,
+            40.2997655,
+            41.2279415
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.9291495,
+            "min": 40.2997655,
+            "max": 41.2279415
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            40.796600000000005,
+            39.446622,
+            40.536288
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.536288,
+            "min": 39.446622,
+            "max": 40.796600000000005
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            497.085012,
+            514.651505,
+            502.54394199999996
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 502.54394199999996,
+            "min": 497.085012,
+            "max": 514.651505
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            43.17091250000001,
+            42.025180999999996,
+            41.217451000000004
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.025180999999996,
+            "min": 41.217451000000004,
+            "max": 43.17091250000001
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            41.598188,
+            41.292097,
+            41.853774
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.598188,
+            "min": 41.292097,
+            "max": 41.853774
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            486.376706,
+            417.512199,
+            412.74306
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 417.512199,
+            "min": 412.74306,
+            "max": 486.376706
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            42.683958000000004,
+            41.651239,
+            45.208232
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.683958000000004,
+            "min": 41.651239,
+            "max": 45.208232
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            42.310067,
+            40.886194,
+            44.986594
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.310067,
+            "min": 40.886194,
+            "max": 44.986594
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            429.35479050000004,
+            432.15833100000003,
+            436.063812
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 432.15833100000003,
+            "min": 429.35479050000004,
+            "max": 436.063812
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            40.700822499999994,
+            40.527265,
+            41.9603315
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.700822499999994,
+            "min": 40.527265,
+            "max": 41.9603315
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            40.462722,
+            40.519207,
+            40.868182000000004
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.519207,
+            "min": 40.462722,
+            "max": 40.868182000000004
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            409.29577900000004,
+            415.858538,
+            490.745718
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 415.858538,
+            "min": 409.29577900000004,
+            "max": 490.745718
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            40.424618499999994,
+            44.229988999999996,
+            41.3662145
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.3662145,
+            "min": 40.424618499999994,
+            "max": 44.229988999999996
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            40.305488,
+            44.347547,
+            41.099848
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.099848,
+            "min": 40.305488,
+            "max": 44.347547
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            563.192496,
+            480.530756,
+            544.9786489999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 544.9786489999999,
+            "min": 480.530756,
+            "max": 563.192496
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            43.425682,
+            43.8181035,
+            43.35834800000001
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 43.425682,
+            "min": 43.35834800000001,
+            "max": 43.8181035
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            43.410389,
+            43.895787,
+            43.527847
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 43.527847,
+            "min": 43.410389,
+            "max": 43.895787
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            499.12943350000006,
+            496.35191499999996,
+            490.50687150000005
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 496.35191499999996,
+            "min": 490.50687150000005,
+            "max": 499.12943350000006
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            43.31220149999999,
+            41.1597575,
+            40.860087500000006
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.1597575,
+            "min": 40.860087500000006,
+            "max": 43.31220149999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            43.428613999999996,
+            40.704539,
+            41.018289
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.018289,
+            "min": 40.704539,
+            "max": 43.428613999999996
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            547.36717,
+            529.09631,
+            579.6210315000001
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 547.36717,
+            "min": 529.09631,
+            "max": 579.6210315000001
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            44.520354999999995,
+            43.713183,
+            45.308440999999995
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 44.520354999999995,
+            "min": 43.713183,
+            "max": 45.308440999999995
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            44.753572,
+            43.139757,
+            45.42975199999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 44.753572,
+            "min": 43.139757,
+            "max": 45.42975199999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            512.8258325,
+            488.805575,
+            505.07851650000003
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 505.07851650000003,
+            "min": 488.805575,
+            "max": 512.8258325
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            43.060178500000006,
+            44.923541,
+            44.270178
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 44.270178,
+            "min": 43.060178500000006,
+            "max": 44.923541
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            42.543939,
+            45.237864,
+            44.49511
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 44.49511,
+            "min": 42.543939,
+            "max": 45.237864
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            490.19787550000007,
+            511.77686299999993,
+            441.5314675
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 490.19787550000007,
+            "min": 441.5314675,
+            "max": 511.77686299999993
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            39.470264,
+            40.60313,
+            41.37629199999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.60313,
+            "min": 39.470264,
+            "max": 41.37629199999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            38.895212,
+            40.454477000000004,
+            41.218225
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 40.454477000000004,
+            "min": 38.895212,
+            "max": 41.218225
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            431.771432,
+            412.86370500000004,
+            415.008459
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 415.008459,
+            "min": 412.86370500000004,
+            "max": 431.771432
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            43.905061,
+            42.3578365,
+            38.727307
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.3578365,
+            "min": 38.727307,
+            "max": 43.905061
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9995869048848497,
+            "min": 0.9995869048848497,
+            "max": 0.9995869048848497
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            43.827044,
+            43.099681000000004,
+            39.077773
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 43.099681000000004,
+            "min": 39.077773,
+            "max": 43.827044
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.999578710855217,
+            "min": 0.999578710855217,
+            "max": 0.999578710855217
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            575.0235195,
+            469.807337,
+            460.09688400000005
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 469.807337,
+            "min": 460.09688400000005,
+            "max": 575.0235195
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.5001794737278074,
+            "min": 0.47436286826628377,
+            "max": 0.5001794737278074
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            47.1487995,
+            46.257115,
+            44.325670499999994
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 46.257115,
+            "min": 44.325670499999994,
+            "max": 47.1487995
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.3770525663534029,
+            "min": 0.2804915831870288,
+            "max": 0.3770525663534029
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            46.090617,
+            46.019774999999996,
+            42.589077
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 46.019774999999996,
+            "min": 42.589077,
+            "max": 46.090617
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.5127088892009549,
+            "min": 0.38140710574357534,
+            "max": 0.5127088892009549
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            403.515936,
+            403.0499105,
+            420.6943995
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 403.515936,
+            "min": 403.0499105,
+            "max": 420.6943995
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.5001794737278074,
+            "min": 0.5001794737278074,
+            "max": 0.5001794737278074
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            46.617109500000005,
+            46.0837685,
+            46.127422
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 46.127422,
+            "min": 46.0837685,
+            "max": 46.617109500000005
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.3770525663534029,
+            "min": 0.3770525663534029,
+            "max": 0.3770525663534029
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            46.451173,
+            46.034330999999995,
+            45.955064
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 46.034330999999995,
+            "min": 45.955064,
+            "max": 46.451173
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.5127088892009549,
+            "min": 0.5127088892009549,
+            "max": 0.5127088892009549
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            440.3976175,
+            513.352164,
+            452.812892
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 452.812892,
+            "min": 440.3976175,
+            "max": 513.352164
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            41.05618499999999,
+            45.490026,
+            42.7042595
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.7042595,
+            "min": 41.05618499999999,
+            "max": 45.490026
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9913250025818444,
+            "min": 0.9913250025818444,
+            "max": 0.9913250025818444
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            40.943343999999996,
+            45.008314,
+            42.449252
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.449252,
+            "min": 40.943343999999996,
+            "max": 45.008314
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9905912090998455,
+            "min": 0.9905912090998455,
+            "max": 0.9905912090998455
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            415.8006795,
+            408.8015815,
+            406.94001749999995
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 408.8015815,
+            "min": 406.94001749999995,
+            "max": 415.8006795
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            42.9492785,
+            42.49538999999999,
+            41.877545000000005
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.49538999999999,
+            "min": 41.877545000000005,
+            "max": 42.9492785
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9913250025818444,
+            "min": 0.9913250025818444,
+            "max": 0.9913250025818444
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            42.915849,
+            42.281479,
+            42.06769
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.281479,
+            "min": 42.06769,
+            "max": 42.915849
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9905912090998455,
+            "min": 0.9905912090998455,
+            "max": 0.9905912090998455
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            538.811414,
+            541.8074305,
+            511.56564299999997
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 538.811414,
+            "min": 511.56564299999997,
+            "max": 541.8074305
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            45.601475,
+            44.798965499999994,
+            42.500231
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 44.798965499999994,
+            "min": 42.500231,
+            "max": 45.601475
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9913250025818444,
+            "min": 0.9913250025818444,
+            "max": 0.9913250025818444
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            45.751468,
+            44.785073000000004,
+            42.225583
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 44.785073000000004,
+            "min": 42.225583,
+            "max": 45.751468
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9905912090998455,
+            "min": 0.9905912090998455,
+            "max": 0.9905912090998455
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            510.8400934999999,
+            484.0764240000001,
+            502.95273249999997
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 502.95273249999997,
+            "min": 484.0764240000001,
+            "max": 510.8400934999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            42.715224500000005,
+            42.5738955,
+            42.9357785
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.715224500000005,
+            "min": 42.5738955,
+            "max": 42.9357785
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9913250025818444,
+            "min": 0.9913250025818444,
+            "max": 0.9913250025818444
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            42.291698000000004,
+            42.322407999999996,
+            42.824754999999996
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.322407999999996,
+            "min": 42.291698000000004,
+            "max": 42.824754999999996
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9905912090998455,
+            "min": 0.9905912090998455,
+            "max": 0.9905912090998455
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            500.4855575,
+            506.09629,
+            507.7275565
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 506.09629,
+            "min": 500.4855575,
+            "max": 507.7275565
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            43.123890499999995,
+            40.488431,
+            42.5064635
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.5064635,
+            "min": 40.488431,
+            "max": 43.123890499999995
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9913250025818444,
+            "min": 0.9913250025818444,
+            "max": 0.9913250025818444
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            42.968281,
+            40.621629999999996,
+            43.286979
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.968281,
+            "min": 40.621629999999996,
+            "max": 43.286979
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9905912090998455,
+            "min": 0.9905912090998455,
+            "max": 0.9905912090998455
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            484.0605695,
+            476.2552265,
+            481.359035
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 481.359035,
+            "min": 476.2552265,
+            "max": 484.0605695
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            41.575996,
+            41.8712465,
+            42.343371000000005
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.8712465,
+            "min": 41.575996,
+            "max": 42.343371000000005
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9913250025818444,
+            "min": 0.9913250025818444,
+            "max": 0.9913250025818444
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            41.475636,
+            41.918189,
+            41.861847
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 41.861847,
+            "min": 41.475636,
+            "max": 41.918189
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9905912090998455,
+            "min": 0.9905912090998455,
+            "max": 0.9905912090998455
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            557.068064,
+            481.259788,
+            516.9839735
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 516.9839735,
+            "min": 481.259788,
+            "max": 557.068064
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            45.564479999999996,
+            45.3668605,
+            40.0725155
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 45.3668605,
+            "min": 40.0725155,
+            "max": 45.564479999999996
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9913250025818444,
+            "min": 0.9913250025818444,
+            "max": 0.9913250025818444
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            45.367489,
+            45.348563,
+            39.673785
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 45.348563,
+            "min": 39.673785,
+            "max": 45.367489
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9905912090998455,
+            "min": 0.9905912090998455,
+            "max": 0.9905912090998455
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            419.57770750000003,
+            399.56185899999997,
+            432.255935
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 419.57770750000003,
+            "min": 399.56185899999997,
+            "max": 432.255935
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.7318662506557694,
+            "min": 0.7318662506557694,
+            "max": 0.7318662506557694
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            46.2282715,
+            42.7907685,
+            41.85122500000001
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.7907685,
+            "min": 41.85122500000001,
+            "max": 46.2282715
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9913250025818444,
+            "min": 0.9913250025818444,
+            "max": 0.9913250025818444
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            46.149761999999996,
+            42.718675,
+            42.011851
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.718675,
+            "min": 42.011851,
+            "max": 46.149761999999996
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9905912090998455,
+            "min": 0.9905912090998455,
+            "max": 0.9905912090998455
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            423.63367500000004,
+            470.75088850000003,
+            439.968968
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 439.968968,
+            "min": 423.63367500000004,
+            "max": 470.75088850000003
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.44338294171245546,
+            "min": 0.44338294171245546,
+            "max": 0.44338294171245546
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            46.121737499999995,
+            45.5786075,
+            46.9367995
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 46.121737499999995,
+            "min": 45.5786075,
+            "max": 46.9367995
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.3770525663534029,
+            "min": 0.3770525663534029,
+            "max": 0.3770525663534029
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            45.88631,
+            45.479406,
+            47.631725
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 45.88631,
+            "min": 45.479406,
+            "max": 47.631725
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.5127088892009549,
+            "min": 0.5127088892009549,
+            "max": 0.5127088892009549
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            416.16517600000003,
+            415.9972535,
+            398.65956400000005
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 415.9972535,
+            "min": 398.65956400000005,
+            "max": 416.16517600000003
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.44338294171245546,
+            "min": 0.44338294171245546,
+            "max": 0.44338294171245546
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            46.144519499999994,
+            41.775755999999994,
+            46.379028500000004
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 46.144519499999994,
+            "min": 41.775755999999994,
+            "max": 46.379028500000004
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.3770525663534029,
+            "min": 0.3770525663534029,
+            "max": 0.3770525663534029
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            46.270728999999996,
+            42.553332,
+            46.049701999999996
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 46.049701999999996,
+            "min": 42.553332,
+            "max": 46.270728999999996
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.5127088892009549,
+            "min": 0.5127088892009549,
+            "max": 0.5127088892009549
+          }
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "baseline/matrix/write_back--defer--all/delay/trace-defer-delay-1794278369666607421.json",
+          "sha256": "70ee3fcc2745f9dd2245d4ba99392d05f77faeac0d04e8b29a1922cdff4eb7d4"
+        },
+        {
+          "path": "baseline/matrix/write_back--defer--all/stream/trace-defer-stream-1794278673971741449.json",
+          "sha256": "7033aba4ef05bb5cea470ab8256c91843df01930d7b4cac233dd32466d358af0"
+        },
+        {
+          "path": "baseline/matrix/write_back--defer--through_victim/delay/trace-defer-delay-1794289558235184246.json",
+          "sha256": "a1df7949e32d331e5452a19087a454919d38e467d7a5066f408df0fea13929d0"
+        },
+        {
+          "path": "baseline/matrix/write_back--defer--through_victim/stream/trace-defer-stream-1794289863423451109.json",
+          "sha256": "1c9c3a7d02730868eb2b359f73b183ee16c53c701412d1a4e6301011d959b190"
+        },
+        {
+          "path": "baseline/matrix/write_back--defer--victim/delay/trace-defer-delay-1794283917720722750.json",
+          "sha256": "17405e91d0997412c9cacf21ef88e34519fef4936925ce5f8c2857101b8b0927"
+        },
+        {
+          "path": "baseline/matrix/write_back--defer--victim/stream/trace-defer-stream-1794284223235959937.json",
+          "sha256": "d25703b854ea30648cfc686edf59a5310e2eb260e0a66855b072f8b6b8e886bb"
+        },
+        {
+          "path": "baseline/matrix/write_back--normal--all/delay/trace-normal-delay-1794279161187377505.json",
+          "sha256": "854a96a43ab577d59caa41fc31698da3a084de9f23a577c2a380dc8c89f50c1e"
+        },
+        {
+          "path": "baseline/matrix/write_back--normal--all/stream/trace-normal-stream-1794279467159235581.json",
+          "sha256": "06acafa2540912f08d1966dc17c11681c8911ec4a646fb904b8a39cfe8a7ed5a"
+        },
+        {
+          "path": "baseline/matrix/write_back--skip--all/delay/trace-skip-delay-1794286310781260150.json",
+          "sha256": "1cffab672f3430e9510883d8da65b35ada3410592c0746408032bdd64e879d88"
+        },
+        {
+          "path": "baseline/matrix/write_back--skip--all/stream/trace-skip-stream-1794286614402061471.json",
+          "sha256": "e786192043ac9ba23ecefe5e2a90fe3c7d0abdfebd50b6c516ffa1e1d1789e81"
+        },
+        {
+          "path": "baseline/matrix/write_through--defer--all/delay/trace-defer-delay-1794280742757249796.json",
+          "sha256": "d5c6c89827643335ac1431d98bf65f3ff624e8c9c96348306fcf7d57ce37783f"
+        },
+        {
+          "path": "baseline/matrix/write_through--defer--all/stream/trace-defer-stream-1794281047236907490.json",
+          "sha256": "4d744bd690f06a3a09e0d172c09f1eba793317a5a7fe01a36c97a3b716a3fd2a"
+        },
+        {
+          "path": "baseline/matrix/write_through--defer--through_victim/delay/trace-defer-delay-1794284718911020404.json",
+          "sha256": "bde49d2c78a2405ebc83d8ed4586c6aa7fd56632677c7ac52802d9e247916fe7"
+        },
+        {
+          "path": "baseline/matrix/write_through--defer--through_victim/stream/trace-defer-stream-1794285026159655203.json",
+          "sha256": "55f3ee9ca8047d8e501f955b2c6d50e519024a266a369f029eea54c4c8fe8f2f"
+        },
+        {
+          "path": "baseline/matrix/write_through--defer--victim/delay/trace-defer-delay-1794281534398047805.json",
+          "sha256": "8a0aa83ae7335656a885b956bc4a63ebeb649b59161d06e07e149bd8e7d01c3a"
+        },
+        {
+          "path": "baseline/matrix/write_through--defer--victim/stream/trace-defer-stream-1794281840712666582.json",
+          "sha256": "50cc1a9a62eb562e773b53d2e44fb202649c10d186124e247ff3c215e666f4f3"
+        },
+        {
+          "path": "baseline/matrix/write_through--normal--all/delay/trace-normal-delay-1794285508454314394.json",
+          "sha256": "79f3d493d5759fddad0d735b4273235b89d1ec7fdb514010b360c03c155f8cbd"
+        },
+        {
+          "path": "baseline/matrix/write_through--normal--all/stream/trace-normal-stream-1794285812924699147.json",
+          "sha256": "9c1cc8f22278e530eeb98651302b3cd5249d2d3459c1d067c9f657d5b98aaec7"
+        },
+        {
+          "path": "baseline/matrix/write_through--skip--all/delay/trace-skip-delay-1794283131929709715.json",
+          "sha256": "192f94fe79fb92220abe037c067098f2a50f0dfeaa06ad30830f5be819420d73"
+        },
+        {
+          "path": "baseline/matrix/write_through--skip--all/stream/trace-skip-stream-1794283434932949471.json",
+          "sha256": "a443b89d6341b1cded33f767639cc84ba382d3488ffbe04cf541985bd134e44f"
+        },
+        {
+          "path": "baseline/matrix/write_through_selective--defer--all/delay/trace-defer-delay-1794288764564183792.json",
+          "sha256": "affba0048bfcc5ff73caa3b461d1f25189fd84d31fe4fa1d6c88b9ca6885235d"
+        },
+        {
+          "path": "baseline/matrix/write_through_selective--defer--all/stream/trace-defer-stream-1794289069081845859.json",
+          "sha256": "d3e11abeb6aae47f316926551e730c84a6a362fcb8a1303e64ca0b4f75a73d35"
+        },
+        {
+          "path": "baseline/matrix/write_through_selective--defer--through_victim/delay/trace-defer-delay-1794282340429884015.json",
+          "sha256": "70adc9a4b9382943c4817724a6f3b4a4f4c9d8daec9b38221d2f3633409d5811"
+        },
+        {
+          "path": "baseline/matrix/write_through_selective--defer--through_victim/stream/trace-defer-stream-1794282643399426243.json",
+          "sha256": "ad422a70ee4436624b1d541d591de60a61854efe4599af309be65fc5ff5af3db"
+        },
+        {
+          "path": "baseline/matrix/write_through_selective--defer--victim/delay/trace-defer-delay-1794279952416156464.json",
+          "sha256": "31db31e5330c459542cdbfb2899a90abea05414861d03a2c1573641ad9fb26ee"
+        },
+        {
+          "path": "baseline/matrix/write_through_selective--defer--victim/stream/trace-defer-stream-1794280256754177303.json",
+          "sha256": "3c3f30da9ca3f920aef90b06f2a7f31f3d45b2af0940f246e2a9ef613bf0298c"
+        },
+        {
+          "path": "baseline/matrix/write_through_selective--normal--all/delay/trace-normal-delay-1794287122644903451.json",
+          "sha256": "9390496ea475c59086ed772e66c0ac29a56769f6270d6dffc050c88d75d6a083"
+        },
+        {
+          "path": "baseline/matrix/write_through_selective--normal--all/stream/trace-normal-stream-1794287433118177223.json",
+          "sha256": "dae54ed764a21ab301d0c99d49440126ea8254b3249771ecf6e9742296aee360"
+        },
+        {
+          "path": "baseline/matrix/write_through_selective--skip--all/delay/trace-skip-delay-1794287945144128193.json",
+          "sha256": "6f0d3985e4bc4ad7e5e63b5bfccb1240ab4c6c886a06f826a1439970aaae6e9a"
+        },
+        {
+          "path": "baseline/matrix/write_through_selective--skip--all/stream/trace-skip-stream-1794288252369622244.json",
+          "sha256": "ebb3fa99990143a50668b6880e3765a3d1d9675c45e7a83f3483da908d1d809d"
+        }
+      ]
+    },
+    "token4x": {
+      "accepted_trials": 90,
+      "prompt_varying_positions": [
+        [
+          "claude:83c03d7d-2292-63d1-5865-130bc0cca693",
+          "tail-0",
+          "post_tool_tail"
+        ]
+      ],
+      "trace_rounds": 16,
+      "tools": 12,
+      "tool_duration_seconds": {
+        "n": 12,
+        "median": 7.516999959945679,
+        "min": 2.4179999828338623,
+        "max": 72.70899987220764
+      },
+      "planned_trace_input_tokens": 144866,
+      "planned_trace_output_tokens": 328,
+      "rows": [
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            615.1681074999999,
+            563.926322,
+            593.6319990000001
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 593.6319990000001,
+            "min": 563.926322,
+            "max": 615.1681074999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            72.4762535,
+            72.9491185,
+            72.23544199999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 72.4762535,
+            "min": 72.23544199999999,
+            "max": 72.9491185
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9998957871974572,
+            "min": 0.9998957871974572,
+            "max": 0.9998957871974572
+          }
+        },
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            101.34374799999999,
+            101.62375399999999,
+            101.254915
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 101.34374799999999,
+            "min": 101.254915,
+            "max": 101.62375399999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9999097907144575,
+            "min": 0.9999097907144575,
+            "max": 0.9999097907144575
+          }
+        },
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            483.28317450000003,
+            515.9556000000001,
+            479.62539100000004
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 483.28317450000003,
+            "min": 479.62539100000004,
+            "max": 515.9556000000001
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            74.845464,
+            74.12570649999999,
+            73.8003715
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 74.12570649999999,
+            "min": 73.8003715,
+            "max": 74.845464
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9998957871974572,
+            "min": 0.9998957871974572,
+            "max": 0.9998957871974572
+          }
+        },
+        {
+          "configuration": "write_back--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            102.154779,
+            101.918307,
+            101.87531700000001
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 101.918307,
+            "min": 101.87531700000001,
+            "max": 102.154779
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9999097907144575,
+            "min": 0.9999097907144575,
+            "max": 0.9999097907144575
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            550.7162334999999,
+            586.718301,
+            560.950039
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 560.950039,
+            "min": 550.7162334999999,
+            "max": 586.718301
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            74.000464,
+            73.4732355,
+            74.6684645
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 74.000464,
+            "min": 73.4732355,
+            "max": 74.6684645
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9998957871974572,
+            "min": 0.9998957871974572,
+            "max": 0.9998957871974572
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            102.049832,
+            101.710341,
+            102.839524
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 102.049832,
+            "min": 101.710341,
+            "max": 102.839524
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9999097907144575,
+            "min": 0.9999097907144575,
+            "max": 0.9999097907144575
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            475.7533725,
+            477.382235,
+            506.50008450000007
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 477.382235,
+            "min": 475.7533725,
+            "max": 506.50008450000007
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            73.7494775,
+            73.20747499999999,
+            73.68805400000001
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 73.68805400000001,
+            "min": 73.20747499999999,
+            "max": 73.7494775
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9998957871974572,
+            "min": 0.9998957871974572,
+            "max": 0.9998957871974572
+          }
+        },
+        {
+          "configuration": "write_back--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            102.194339,
+            101.190112,
+            101.36145
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 101.36145,
+            "min": 101.190112,
+            "max": 102.194339
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9999097907144575,
+            "min": 0.9999097907144575,
+            "max": 0.9999097907144575
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            551.4128995000001,
+            605.2650495,
+            577.3412535
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 577.3412535,
+            "min": 551.4128995000001,
+            "max": 605.2650495
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            75.19126,
+            74.2831225,
+            72.8982505
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 74.2831225,
+            "min": 72.8982505,
+            "max": 75.19126
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9998957871974572,
+            "min": 0.9998957871974572,
+            "max": 0.9998957871974572
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            103.517984,
+            101.72872500000001,
+            102.458879
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 102.458879,
+            "min": 101.72872500000001,
+            "max": 103.517984
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9999097907144575,
+            "min": 0.9999097907144575,
+            "max": 0.9999097907144575
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            487.2407905,
+            523.6940095,
+            491.9048545
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 491.9048545,
+            "min": 487.2407905,
+            "max": 523.6940095
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            75.737463,
+            75.74067749999999,
+            74.17750199999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 75.737463,
+            "min": 74.17750199999999,
+            "max": 75.74067749999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9998957871974572,
+            "min": 0.9998957871974572,
+            "max": 0.9998957871974572
+          }
+        },
+        {
+          "configuration": "write_back--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            104.486071,
+            104.39723099999999,
+            101.357728
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 104.39723099999999,
+            "min": 101.357728,
+            "max": 104.486071
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9999097907144575,
+            "min": 0.9999097907144575,
+            "max": 0.9999097907144575
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            580.3961939999999,
+            553.4699215,
+            534.8890485
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 553.4699215,
+            "min": 534.8890485,
+            "max": 580.3961939999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            74.1695985,
+            74.7212485,
+            73.97294
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 74.1695985,
+            "min": 73.97294,
+            "max": 74.7212485
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9998957871974572,
+            "min": 0.9998957871974572,
+            "max": 0.9998957871974572
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            102.625827,
+            103.376206,
+            102.13678599999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 102.625827,
+            "min": 102.13678599999999,
+            "max": 103.376206
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9999097907144575,
+            "min": 0.9999097907144575,
+            "max": 0.9999097907144575
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            481.9233655,
+            480.864733,
+            532.0989815
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 481.9233655,
+            "min": 480.864733,
+            "max": 532.0989815
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            75.816485,
+            74.70132699999999,
+            75.28094200000001
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 75.28094200000001,
+            "min": 74.70132699999999,
+            "max": 75.816485
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9998957871974572,
+            "min": 0.9998957871974572,
+            "max": 0.9998957871974572
+          }
+        },
+        {
+          "configuration": "write_back--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            104.407031,
+            103.268453,
+            103.187956
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 103.268453,
+            "min": 103.187956,
+            "max": 104.407031
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9999097907144575,
+            "min": 0.9999097907144575,
+            "max": 0.9999097907144575
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            487.5667105,
+            534.8747905,
+            532.2466479999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 532.2466479999999,
+            "min": 487.5667105,
+            "max": 534.8747905
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            69.8733775,
+            74.15670150000001,
+            70.556968
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 70.556968,
+            "min": 69.8733775,
+            "max": 74.15670150000001
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9998957871974572,
+            "min": 0.9998957871974572,
+            "max": 0.9998957871974572
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            99.623925,
+            101.452846,
+            100.436627
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 100.436627,
+            "min": 99.623925,
+            "max": 101.452846
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9999097907144575,
+            "min": 0.9999097907144575,
+            "max": 0.9999097907144575
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            477.269021,
+            480.79951200000005,
+            483.33489299999997
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 480.79951200000005,
+            "min": 477.269021,
+            "max": 483.33489299999997
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            69.85849800000001,
+            70.1580245,
+            73.72257499999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 70.1580245,
+            "min": 69.85849800000001,
+            "max": 73.72257499999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9998957871974572,
+            "min": 0.9998957871974572,
+            "max": 0.9998957871974572
+          }
+        },
+        {
+          "configuration": "write_back--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            99.907696,
+            100.076315,
+            101.573575
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 100.076315,
+            "min": 99.907696,
+            "max": 101.573575
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9999097907144575,
+            "min": 0.9999097907144575,
+            "max": 0.9999097907144575
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            530.152352,
+            528.721011,
+            585.077946
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 530.152352,
+            "min": 528.721011,
+            "max": 585.077946
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            74.792688,
+            74.876188,
+            74.2760255
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 74.792688,
+            "min": 74.2760255,
+            "max": 74.876188
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.600708647057291,
+            "min": 0.600708647057291,
+            "max": 0.600708647057291
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            63.929567000000006,
+            63.857634,
+            63.16004
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 63.857634,
+            "min": 63.16004,
+            "max": 63.929567000000006
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6933184989174885,
+            "min": 0.6933184989174885,
+            "max": 0.6933184989174885
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            503.1277120000001,
+            506.63213899999994,
+            490.9611165
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 503.1277120000001,
+            "min": 490.9611165,
+            "max": 506.63213899999994
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            74.70593000000001,
+            74.4107715,
+            74.43188349999998
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 74.43188349999998,
+            "min": 74.4107715,
+            "max": 74.70593000000001
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.600708647057291,
+            "min": 0.600708647057291,
+            "max": 0.600708647057291
+          }
+        },
+        {
+          "configuration": "write_through--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            64.08497,
+            63.412324000000005,
+            63.689212
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 63.689212,
+            "min": 63.412324000000005,
+            "max": 64.08497
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6933184989174885,
+            "min": 0.6933184989174885,
+            "max": 0.6933184989174885
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            627.490891,
+            571.6401364999999,
+            599.9416905
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 599.9416905,
+            "min": 571.6401364999999,
+            "max": 627.490891
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            73.6489785,
+            73.9605605,
+            74.2394535
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 73.9605605,
+            "min": 73.6489785,
+            "max": 74.2394535
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.600708647057291,
+            "min": 0.600708647057291,
+            "max": 0.600708647057291
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            62.290089,
+            62.566618000000005,
+            63.234501
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 62.566618000000005,
+            "min": 62.290089,
+            "max": 63.234501
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6933184989174885,
+            "min": 0.6933184989174885,
+            "max": 0.6933184989174885
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            529.7775105,
+            526.2874660000001,
+            522.1498405
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 526.2874660000001,
+            "min": 522.1498405,
+            "max": 529.7775105
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            73.3616315,
+            73.8022275,
+            72.780445
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 73.3616315,
+            "min": 72.780445,
+            "max": 73.8022275
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.600708647057291,
+            "min": 0.600708647057291,
+            "max": 0.600708647057291
+          }
+        },
+        {
+          "configuration": "write_through--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            62.946509,
+            62.21194,
+            61.904934000000004
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 62.21194,
+            "min": 61.904934000000004,
+            "max": 62.946509
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6933184989174885,
+            "min": 0.6933184989174885,
+            "max": 0.6933184989174885
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            571.4382410000001,
+            608.345848,
+            581.9323925
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 581.9323925,
+            "min": 571.4382410000001,
+            "max": 608.345848
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            74.9830015,
+            74.7409215,
+            75.0631945
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 74.9830015,
+            "min": 74.7409215,
+            "max": 75.0631945
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.600708647057291,
+            "min": 0.600708647057291,
+            "max": 0.600708647057291
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            64.496544,
+            64.861324,
+            64.52656499999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 64.52656499999999,
+            "min": 64.496544,
+            "max": 64.861324
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6933184989174885,
+            "min": 0.6933184989174885,
+            "max": 0.6933184989174885
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            529.8015905,
+            526.878929,
+            522.8278995
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 526.878929,
+            "min": 522.8278995,
+            "max": 529.8015905
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            74.8203645,
+            75.017092,
+            74.51486799999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 74.8203645,
+            "min": 74.51486799999999,
+            "max": 75.017092
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.600708647057291,
+            "min": 0.600708647057291,
+            "max": 0.600708647057291
+          }
+        },
+        {
+          "configuration": "write_through--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            63.845516,
+            64.203672,
+            64.334901
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 64.203672,
+            "min": 63.845516,
+            "max": 64.334901
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6933184989174885,
+            "min": 0.6933184989174885,
+            "max": 0.6933184989174885
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            543.9864295,
+            528.724568,
+            546.114113
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 543.9864295,
+            "min": 528.724568,
+            "max": 546.114113
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            73.62355,
+            73.53140950000001,
+            73.53771300000001
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 73.53771300000001,
+            "min": 73.53140950000001,
+            "max": 73.62355
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.600708647057291,
+            "min": 0.600708647057291,
+            "max": 0.600708647057291
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            61.904388999999995,
+            61.766349,
+            61.738974
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 61.766349,
+            "min": 61.738974,
+            "max": 61.904388999999995
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6933184989174885,
+            "min": 0.6933184989174885,
+            "max": 0.6933184989174885
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            495.70320300000003,
+            484.6402385,
+            489.55404949999996
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 489.55404949999996,
+            "min": 484.6402385,
+            "max": 495.70320300000003
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            73.7011055,
+            73.5842595,
+            73.568289
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 73.5842595,
+            "min": 73.568289,
+            "max": 73.7011055
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.600708647057291,
+            "min": 0.600708647057291,
+            "max": 0.600708647057291
+          }
+        },
+        {
+          "configuration": "write_through--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            61.921091,
+            61.666869999999996,
+            61.813819
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 61.813819,
+            "min": 61.666869999999996,
+            "max": 61.921091
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6933184989174885,
+            "min": 0.6933184989174885,
+            "max": 0.6933184989174885
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            624.792608,
+            624.0676505,
+            632.4501525
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 624.792608,
+            "min": 624.0676505,
+            "max": 632.4501525
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.5001587674126434,
+            "min": 0.5001587674126434,
+            "max": 0.5001587674126434
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            173.864224,
+            173.12594,
+            173.7442815
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 173.7442815,
+            "min": 173.12594,
+            "max": 173.864224
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.3780058880233437,
+            "min": 0.3780058880233437,
+            "max": 0.3780058880233437
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            298.99187,
+            297.38903700000003,
+            298.790232
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 298.790232,
+            "min": 297.38903700000003,
+            "max": 298.99187
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.32382126533557853,
+            "min": 0.32382126533557853,
+            "max": 0.32382126533557853
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            521.9999429999999,
+            553.7655335000001,
+            538.3853555
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 538.3853555,
+            "min": 521.9999429999999,
+            "max": 553.7655335000001
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.5001587674126434,
+            "min": 0.5001587674126434,
+            "max": 0.5001587674126434
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            172.59365799999998,
+            173.38656000000003,
+            173.431439
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 173.38656000000003,
+            "min": 172.59365799999998,
+            "max": 173.431439
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.3780058880233437,
+            "min": 0.3780058880233437,
+            "max": 0.3780058880233437
+          }
+        },
+        {
+          "configuration": "write_through--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            297.356607,
+            297.955332,
+            298.34447600000004
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 297.955332,
+            "min": 297.356607,
+            "max": 298.34447600000004
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.32382126533557853,
+            "min": 0.32382126533557853,
+            "max": 0.32382126533557853
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            529.6696375,
+            529.3874615000001,
+            555.9957019999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 529.6696375,
+            "min": 529.3874615000001,
+            "max": 555.9957019999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            47.0592435,
+            47.178646500000006,
+            47.9686385
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 47.178646500000006,
+            "min": 47.0592435,
+            "max": 47.9686385
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.8650965271083553,
+            "min": 0.8650965271083553,
+            "max": 0.8650965271083553
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            43.532758,
+            43.863541,
+            44.653297
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 43.863541,
+            "min": 43.532758,
+            "max": 44.653297
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9984664421457782,
+            "min": 0.9984664421457782,
+            "max": 0.9984664421457782
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            475.9182605,
+            467.2437775,
+            466.3450125
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 467.2437775,
+            "min": 466.3450125,
+            "max": 475.9182605
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            48.1569475,
+            47.7482705,
+            47.5840035
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 47.7482705,
+            "min": 47.5840035,
+            "max": 48.1569475
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.8650965271083553,
+            "min": 0.8650965271083553,
+            "max": 0.8650965271083553
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            45.139907,
+            44.474288,
+            44.534719
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 44.534719,
+            "min": 44.474288,
+            "max": 45.139907
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9984664421457782,
+            "min": 0.9984664421457782,
+            "max": 0.9984664421457782
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            478.04501999999997,
+            548.518603,
+            534.425587
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 534.425587,
+            "min": 478.04501999999997,
+            "max": 548.518603
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            48.9153945,
+            49.243117000000005,
+            49.3191395
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 49.243117000000005,
+            "min": 48.9153945,
+            "max": 49.3191395
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.8650965271083553,
+            "min": 0.8650965271083553,
+            "max": 0.8650965271083553
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            45.422751,
+            45.32491,
+            46.229588
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 45.422751,
+            "min": 45.32491,
+            "max": 46.229588
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9984664421457782,
+            "min": 0.9984664421457782,
+            "max": 0.9984664421457782
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            471.73592899999994,
+            480.36909149999997,
+            484.021103
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 480.36909149999997,
+            "min": 471.73592899999994,
+            "max": 484.021103
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            49.568732000000004,
+            49.6801975,
+            49.834525
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 49.6801975,
+            "min": 49.568732000000004,
+            "max": 49.834525
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.8650965271083553,
+            "min": 0.8650965271083553,
+            "max": 0.8650965271083553
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--through_victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            46.416578,
+            47.214897,
+            46.353184999999996
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 46.416578,
+            "min": 46.353184999999996,
+            "max": 47.214897
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9984664421457782,
+            "min": 0.9984664421457782,
+            "max": 0.9984664421457782
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            584.875848,
+            549.2442235,
+            541.4125604999999
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 549.2442235,
+            "min": 541.4125604999999,
+            "max": 584.875848
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            48.62709649999999,
+            47.0124065,
+            48.4146345
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 48.4146345,
+            "min": 47.0124065,
+            "max": 48.62709649999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.8650965271083553,
+            "min": 0.8650965271083553,
+            "max": 0.8650965271083553
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            45.153779,
+            44.503969999999995,
+            44.057817
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 44.503969999999995,
+            "min": 44.057817,
+            "max": 45.153779
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9984664421457782,
+            "min": 0.9984664421457782,
+            "max": 0.9984664421457782
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            473.90719600000006,
+            514.7776749999999,
+            455.2062755
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 473.90719600000006,
+            "min": 455.2062755,
+            "max": 514.7776749999999
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            48.4546505,
+            46.9209615,
+            48.397191
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 48.397191,
+            "min": 46.9209615,
+            "max": 48.4546505
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.8650965271083553,
+            "min": 0.8650965271083553,
+            "max": 0.8650965271083553
+          }
+        },
+        {
+          "configuration": "write_through_selective--defer--victim",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            44.218079,
+            42.611139,
+            43.867802
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 43.867802,
+            "min": 42.611139,
+            "max": 44.218079
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9984664421457782,
+            "min": 0.9984664421457782,
+            "max": 0.9984664421457782
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            519.9889135,
+            496.042777,
+            498.15316049999996
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 498.15316049999996,
+            "min": 496.042777,
+            "max": 519.9889135
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            46.8650085,
+            46.735633,
+            46.251566000000004
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 46.735633,
+            "min": 46.251566000000004,
+            "max": 46.8650085
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.8650965271083553,
+            "min": 0.8650965271083553,
+            "max": 0.8650965271083553
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            43.187534,
+            43.301424999999995,
+            42.692894
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 43.187534,
+            "min": 42.692894,
+            "max": 43.301424999999995
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9984664421457782,
+            "min": 0.9984664421457782,
+            "max": 0.9984664421457782
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            469.6014595,
+            516.994826,
+            519.741587
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 516.994826,
+            "min": 469.6014595,
+            "max": 519.741587
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.6750514268358345,
+            "min": 0.6750514268358345,
+            "max": 0.6750514268358345
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            46.814175,
+            46.30111350000001,
+            46.6928665
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 46.6928665,
+            "min": 46.30111350000001,
+            "max": 46.814175
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.8650965271083553,
+            "min": 0.8650965271083553,
+            "max": 0.8650965271083553
+          }
+        },
+        {
+          "configuration": "write_through_selective--normal--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            43.315917,
+            42.570349,
+            42.919743000000004
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 42.919743000000004,
+            "min": 42.570349,
+            "max": 43.315917
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.9984664421457782,
+            "min": 0.9984664421457782,
+            "max": 0.9984664421457782
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "delay",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            624.7758240000001,
+            627.62121,
+            622.246466
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 624.7758240000001,
+            "min": 622.246466,
+            "max": 627.62121
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.4433545483412257,
+            "min": 0.4433545483412257,
+            "max": 0.4433545483412257
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            154.44646299999997,
+            153.73909700000002,
+            153.55669650000002
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 153.73909700000002,
+            "min": 153.55669650000002,
+            "max": 154.44646299999997
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.3780058880233437,
+            "min": 0.3780058880233437,
+            "max": 0.3780058880233437
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "delay",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            261.22252299999997,
+            260.26301,
+            259.361848
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 260.26301,
+            "min": 259.361848,
+            "max": 261.22252299999997
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.32382126533557853,
+            "min": 0.32382126533557853,
+            "max": 0.32382126533557853
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "stream",
+          "phase": "trace",
+          "requests_per_trial": 16,
+          "trial_latency_medians_ms": [
+            512.6231495,
+            547.2808875000001,
+            587.5530535
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 547.2808875000001,
+            "min": 512.6231495,
+            "max": 587.5530535
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.4433545483412257,
+            "min": 0.3878687890878467,
+            "max": 0.4433545483412257
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail",
+          "requests_per_trial": 4,
+          "trial_latency_medians_ms": [
+            151.36356099999998,
+            153.26351799999998,
+            151.68069500000001
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 151.68069500000001,
+            "min": 151.36356099999998,
+            "max": 153.26351799999998
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.3780058880233437,
+            "min": 0.3780058880233437,
+            "max": 0.3780058880233437
+          }
+        },
+        {
+          "configuration": "write_through_selective--skip--all",
+          "condition": "stream",
+          "phase": "post_tool_tail_fixed_prompt",
+          "requests_per_trial": 3,
+          "trial_latency_medians_ms": [
+            255.94199099999997,
+            258.701872,
+            255.697601
+          ],
+          "latency_ms": {
+            "n": 3,
+            "median": 255.94199099999997,
+            "min": 255.697601,
+            "max": 258.701872
+          },
+          "input_reuse": {
+            "n": 3,
+            "median": 0.32382126533557853,
+            "min": 0.32382126533557853,
+            "max": 0.32382126533557853
+          }
+        }
+      ],
+      "raw_files": [
+        {
+          "path": "token4x/matrix/write_back--defer--all/delay/trace-defer-delay-1794290359318194055.json",
+          "sha256": "243f7a1b04a3a7498c36993630241b4fded76c7471ca40d50951839352c2f6c5"
+        },
+        {
+          "path": "token4x/matrix/write_back--defer--all/stream/trace-defer-stream-1794290670072630474.json",
+          "sha256": "482fda469e49f38380cdf05572e28da0fa41fc0aea97a7a587073374c89d7c7d"
+        },
+        {
+          "path": "token4x/matrix/write_back--defer--through_victim/delay/trace-defer-delay-1794301840768961060.json",
+          "sha256": "388847ff653e4f33806123b6b386580cdd0eb90a387be8e77527a9c4937d4af5"
+        },
+        {
+          "path": "token4x/matrix/write_back--defer--through_victim/stream/trace-defer-stream-1794302147735907436.json",
+          "sha256": "a8b380d263824693f59b67f7623e2f049fa5664812d9d3a6e5d9653dd053f82d"
+        },
+        {
+          "path": "token4x/matrix/write_back--defer--victim/delay/trace-defer-delay-1794296168837505987.json",
+          "sha256": "bd935d9fd57fddaaf77dbbee772acc2e6a706b8d3c747b8b101c58a674695430"
+        },
+        {
+          "path": "token4x/matrix/write_back--defer--victim/stream/trace-defer-stream-1794296474557301181.json",
+          "sha256": "7d91222b345096e242e264ca98c2dc785f0ab24f9596dd3c1f5e476a03b92d81"
+        },
+        {
+          "path": "token4x/matrix/write_back--normal--all/delay/trace-normal-delay-1794291189604143424.json",
+          "sha256": "0e5f303e9270fe6def3edc04e2dfeef3b1e07c37927827ee8f1809b7dbc9c503"
+        },
+        {
+          "path": "token4x/matrix/write_back--normal--all/stream/trace-normal-stream-1794291501086853996.json",
+          "sha256": "b5801926611362d76e3e85a43404345af52f905afd94af84c419a9266151a5be"
+        },
+        {
+          "path": "token4x/matrix/write_back--skip--all/delay/trace-skip-delay-1794298613662393529.json",
+          "sha256": "842137372fcd1be00cc5ac27944d295ba8bf9841e5114c24cd6ec59d6846c18a"
+        },
+        {
+          "path": "token4x/matrix/write_back--skip--all/stream/trace-skip-stream-1794298919087855844.json",
+          "sha256": "83fb477df3279bfff3c4b1475bc0d7cb427aa6d189c7328565bebc1af2b4d0e8"
+        },
+        {
+          "path": "token4x/matrix/write_through--defer--all/delay/trace-defer-delay-1794292852378888259.json",
+          "sha256": "223453d3e4685b0d80a72cdba6f8810a6b82ac680d0737fea9eb8fcfbdbc2193"
+        },
+        {
+          "path": "token4x/matrix/write_through--defer--all/stream/trace-defer-stream-1794293163887039585.json",
+          "sha256": "fcb72d2963a1ca88675572b30031907af63de1446dc59e94d9f1bd82a5d1a221"
+        },
+        {
+          "path": "token4x/matrix/write_through--defer--through_victim/delay/trace-defer-delay-1794296975349218794.json",
+          "sha256": "d0191eb7110c5a5504d0f2af15570c43b84386d41b308b74cfd7faaf7be85a52"
+        },
+        {
+          "path": "token4x/matrix/write_through--defer--through_victim/stream/trace-defer-stream-1794297282539564259.json",
+          "sha256": "f7e77daf97d655e809c7f5553d0ac891a8c54a8dea55214a181a903325359fc9"
+        },
+        {
+          "path": "token4x/matrix/write_through--defer--victim/delay/trace-defer-delay-1794293680842238826.json",
+          "sha256": "1e8f9f3bcd6c475dd95198ea72dba8867acc05f2756aeb5a9acef685bd3d8300"
+        },
+        {
+          "path": "token4x/matrix/write_through--defer--victim/stream/trace-defer-stream-1794293992659228367.json",
+          "sha256": "c48d1f4270ac04f096767807110ea82e987e34c57c25d062927620c46dd9fe9e"
+        },
+        {
+          "path": "token4x/matrix/write_through--normal--all/delay/trace-normal-delay-1794297797852620689.json",
+          "sha256": "b498c4b30ff0fd5c51a3a9a21fefa43fe748ca46a513a280eedde734deeb5789"
+        },
+        {
+          "path": "token4x/matrix/write_through--normal--all/stream/trace-normal-stream-1794298106378369650.json",
+          "sha256": "aba99ebc765c9df0bca22ab5471f9f64d0f8e2a97b6af64674155d1150a301dc"
+        },
+        {
+          "path": "token4x/matrix/write_through--skip--all/delay/trace-skip-delay-1794295354530888774.json",
+          "sha256": "f74047af71c7823faa488081f17deac53849022816ffe9f4a2f08d044cd0cf7c"
+        },
+        {
+          "path": "token4x/matrix/write_through--skip--all/stream/trace-skip-stream-1794295665410853154.json",
+          "sha256": "48cb789082b13c9cec2d276e14696b5b9172fd3d22d4a61f8cc60851258ef879"
+        },
+        {
+          "path": "token4x/matrix/write_through_selective--defer--all/delay/trace-defer-delay-1794301023722105017.json",
+          "sha256": "1b221225710e752299c5d332ee933a57d662e7b1cdfcc9c54a179cafc0a35aa6"
+        },
+        {
+          "path": "token4x/matrix/write_through_selective--defer--all/stream/trace-defer-stream-1794301330172779918.json",
+          "sha256": "6ac5adb9f043707a7d4c27548f0d997bd3189b32492244f9706cfa589c8d09ca"
+        },
+        {
+          "path": "token4x/matrix/write_through_selective--defer--through_victim/delay/trace-defer-delay-1794294519970504817.json",
+          "sha256": "94d0d749e706b8ed038cf22db51709dbc5f8108b95f2b1ddf8416a49e9af967a"
+        },
+        {
+          "path": "token4x/matrix/write_through_selective--defer--through_victim/stream/trace-defer-stream-1794294831090924535.json",
+          "sha256": "63e042a4a7c20f399f9f9165fcfabf9d864d97ed92c958ff8b004041a2d53056"
+        },
+        {
+          "path": "token4x/matrix/write_through_selective--defer--victim/delay/trace-defer-delay-1794292024009513055.json",
+          "sha256": "9663780fda55f86f058ece95767729f6752d00de6d161afb25142477bf29f28b"
+        },
+        {
+          "path": "token4x/matrix/write_through_selective--defer--victim/stream/trace-defer-stream-1794292334433830162.json",
+          "sha256": "b25d9d8d31a1492ad556af53872211b300ef71b00f1c838d997c96772a8d8c1d"
+        },
+        {
+          "path": "token4x/matrix/write_through_selective--normal--all/delay/trace-normal-delay-1794299422363639072.json",
+          "sha256": "6cc0e775875364d2b76a16e59b5295a4ffdd2666c44765b68f0e3e2561c69b94"
+        },
+        {
+          "path": "token4x/matrix/write_through_selective--normal--all/stream/trace-normal-stream-1794299729148073267.json",
+          "sha256": "04a4b4cb73476b1ad5df70317659aba366bb379af161da0632ef76bd229a5930"
+        },
+        {
+          "path": "token4x/matrix/write_through_selective--skip--all/delay/trace-skip-delay-1794300218046584726.json",
+          "sha256": "af5b7cb0e2e2fba9b40d60a09495a3f127c8f82ec65dbf8266507ff1a79b139b"
+        },
+        {
+          "path": "token4x/matrix/write_through_selective--skip--all/stream/trace-skip-stream-1794300524708220551.json",
+          "sha256": "a2c8debdc8e241094abebe8d7068f2a586125d7ba29ef41905870beb85d1e728"
+        }
+      ]
+    }
+  }
+}
