@@ -11,9 +11,8 @@ The larger workload makes a useful difference visible: skipping backups saves
 copying but can lose reusable cache and increase model-request latency. There is
 no consistent overall replay-time improvement from the tested controllers.
 
-See the [November 30 Traditional Chinese presentation](presentation/README.md)
-for nine editable slides, a new fixed-prompt reuse-tail analysis and workload
-characterization hypotheses. No additional GPU measurements were made.
+See the [English presentation and evidence summary](presentation/README.md)
+for seven editable slides and a post-hoc fixed-prompt reuse-tail analysis. No additional GPU measurements were made.
 
 ## Results and interpretation
 
