@@ -69,6 +69,12 @@ content does not make prior execution state or generated outputs identical.
 - No workload boundary where skip or defer reliably outperforms normal has
   been established. Such boundaries remain future experimental questions.
 
+## Workload characterization follow-up
+
+The [crossover study design](CROSSOVER_STUDY.md) adds request-timing localization
+from the existing data and specifies a small controlled synthetic sweep. Its
+new policy experiments have not been implemented or executed.
+
 ## Rebuild the analysis and slides
 
 Run from the workspace containing scripts/. Raw files remain on the PACE host
