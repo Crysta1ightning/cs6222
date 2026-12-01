@@ -3,6 +3,8 @@
 Compare all **15** meaningful combinations of three base write policies and
 normal, skip, defer/all, defer/victim, or defer/through-victim control.
 
+- [Controlled crossover study and agent workload map](docs/crossover-study/README.md):
+  seeded extensible axes, fixed-work episodes, paired plots and trace proxies.
 - [Experiment command entry point](trace-replay/experiments.py): `prepare`, `run`,
   `report`, `plot`, `hierarchy`, `check-environment`, and `verify-reference`.
 - [Reproduction manual](trace-replay/REPRODUCE.md): allocate resources, install

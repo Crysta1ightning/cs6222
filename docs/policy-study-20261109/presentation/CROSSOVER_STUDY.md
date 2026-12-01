@@ -1,6 +1,8 @@
 # A small synthetic study to identify policy crossover conditions
 
-Status: experimental design, not new performance results. Existing data were
+Status: original design, not new performance results. The [implementation
+and current run status](../../crossover-study/README.md) now describe the seeded
+runner, revised axis targets and public-agent workload map. Existing data were
 reanalyzed on December 1, 2026. No GPU allocation or new GPU trials were started.
 All report and presentation text is English.
 
@@ -193,7 +195,7 @@ and forced-flush regime is a useful outcome.
 
 Implemented now: CPU-only localization from all 180 existing trials. Existing
 `contention_check.py --completion fixed-work` can test copy-only interference.
-The full two-session fixed-work policy episode, eviction/reset checks, paired
-sweep runner and crossover plots described here **still require implementation
-and GPU validation**. The existing TraceLab runner remains a timed-tool replay;
+The two-session fixed-work episode, reset checks, paired runner and plots are
+now implemented in `trace-replay/crossover.py` and `plot_crossover.py`; GPU
+validation and measurements are pending resource allocation. The existing TraceLab runner remains a timed-tool replay;
 changing a duration or CLI flag does not make it this experiment.
